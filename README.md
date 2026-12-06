@@ -1,210 +1,80 @@
-# 👋 Hi, I'm Mohit Kushawah
+# Hi, I'm Mohit Kushawah 👋
 
-💻 **MERN Stack Developer | Full Stack Developer**  
-🚀 Building scalable, responsive & user-friendly web applications  
-🤖 Exploring **AI-Assisted Development & Cloud Technologies**
+**Full Stack Developer (MERN Stack)** based in Rajkot, Gujarat, India
 
----
+I have 1 year 5 months of experience building and maintaining production web applications for live client projects. I work end-to-end, from database and API to user interface, and I enjoy building tools that non-technical users can use easily, like design editors and page builders.
 
-## 🧑‍💻 About Me
-
-- 💼 **MERN Stack Developer** with **1 year 4 months of hands-on experience**
-- 🚀 Currently working at **IIH Global Pvt. Ltd.**
-- 🔥 Experienced in building real-world applications using **React.js, Next.js, Node.js & MongoDB**
-- 🧠 Currently learning **Advanced Backend Development & System Design**
-- 🤖 Use **ChatGPT & Google Gemini** for AI-assisted development, debugging, code improvement and technical problem-solving
-- ☁️ Have basic hands-on knowledge of **AWS, EC2, Linux & application deployment**
-- ⚡ Passionate about writing clean, reusable and maintainable code
-- 🎯 Goal: Become a strong **Full-Stack Developer**
+📫 **Reach me:** [kushawah.mohit.c@gmail.com](mailto:kushawah.mohit.c@gmail.com) | [LinkedIn](https://linkedin.com/in/mohit-kushawah)
 
 ---
 
-## 🚀 Tech Stack
+## 🛠️ Tech Stack
 
-### 💻 Frontend
+**Languages**
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java_(Basic)-ED8B00?style=flat&logo=openjdk&logoColor=white)
 
-- HTML5
-- CSS3
-- JavaScript
-- React.js
-- Next.js
-- Redux Toolkit
-- Tailwind CSS
-- Material UI (MUI)
-- Bootstrap
-- Axios
+**Frontend**
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat&logo=redux&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=flat&logo=mui&logoColor=white)
+![Radix UI](https://img.shields.io/badge/Radix_UI-161618?style=flat&logo=radixui&logoColor=white)
 
-### 🔧 Backend
+**Backend**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
 
-- Node.js
-- Express.js
-- RESTful APIs
-- JWT Authentication
+**Databases**
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 
-### 🗄️ Database
+**Payments, Cloud & Tools**
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat&logo=stripe&logoColor=white)
+![PayPal](https://img.shields.io/badge/PayPal-00457C?style=flat&logo=paypal&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS_(S3,_EC2)-232F3E?style=flat&logo=amazonaws&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 
-- MongoDB
-- MySQL
-
-### 🤖 AI & Development
-
-- ChatGPT
-- Google Gemini
-- AI-Assisted Development
-- AI-assisted Debugging & Code Optimization
-
-### ☁️ Cloud & Deployment
-
-- AWS
-- EC2
-- Linux
-- Application Deployment
-
-### ⚙️ Tools
-
-- Git
-- GitHub
-- Postman
-- VS Code
-- Fabric.js
-- GrapesJS
+**Specialised libraries:** Fabric.js (canvas editors), GrapesJS (visual page builders), Formik, Yup, Axios
 
 ---
 
-## 💼 Professional Experience
+## 🚀 Featured Projects
 
-### 👨‍💻 MERN Stack Developer — IIH Global Pvt. Ltd.
+### 🏢 [Company Management System](https://github.com/MOHITKUSHWA/company-management-system)
+A full-stack platform where companies register, manage their staff, and create and assign tasks. Employees get a separate login to view assigned tasks and update their status.
+- JWT authentication with bcrypt password hashing and request validation
+- File and image uploads (Multer, Cloudinary) and email (Nodemailer)
+- Stripe and PayPal payment integration
+- **Stack:** Next.js, TypeScript, Redux, Tailwind CSS, Radix UI, Node.js, Express.js, MongoDB
 
-**2025 – Present | Ahmedabad, Gujarat**
+## 💼 Experience
 
-- Developed and maintained scalable full-stack applications using **MongoDB, Express.js, Next.js and Node.js**
-- Built responsive and reusable user interfaces using **React.js, Next.js, Material UI and Tailwind CSS**
-- Designed and integrated **RESTful APIs**
-- Implemented state management using **Redux Toolkit**
-- Worked on authentication, API integration and frontend-backend communication
-- Debugged and optimized applications to improve performance and reliability
-- Collaborated with development teams following Agile workflows
-- Used **ChatGPT and Google Gemini** for development assistance, debugging, refactoring and technical problem-solving
-- Worked with **AWS/EC2 and Linux environments** for basic application deployment
+**Full Stack Developer (MERN)** | IIH Global Pvt Ltd, Ahmedabad | Nov 2025 – Sep 2026
+Built features on live client websites end-to-end and REST APIs with JWT auth, and contributed to the Fabric.js design editor and GrapesJS page builder. Fixed production bugs, refactored legacy code, and reviewed teammates' code.
 
----
-
-## 📂 Featured Projects
-
-### 📝 Box Social
-
-**Technologies:**  
-`Next.js` `React.js` `Material UI` `Redux Toolkit` `Axios` `Fabric.js`
-
-- Developed a **LinkedIn Post Template Creator**
-- Built an interactive canvas-based editor using **Fabric.js**
-- Implemented functionality to add and customize:
-  - Text
-  - Images
-  - Shapes
-  - Icons
-  - Brand elements
-- Created responsive and reusable UI components
+**MERN Stack Developer Intern** | IIH Global Pvt Ltd, Ahmedabad | May 2025 – Oct 2025
+Built reusable React components and integrated REST APIs for live client projects. Converted to a full-time role.
 
 ---
 
-### 📄 Lynkp
+## 🎓 Education
 
-**Technologies:**  
-`Next.js` `React.js` `Node.js` `Express.js` `MongoDB` `Redux Toolkit` `Axios` `Fabric.js` `GrapesJS`
-
-- Developed a **Resume Builder and Bio Builder** platform
-- Built an interactive resume editor using **Fabric.js**
-- Implemented drag-and-drop template customization
-- Integrated **GrapesJS** for visual bio page creation
-- Developed reusable components and responsive interfaces
-- Integrated frontend applications with backend APIs
+**BCA** – Saurashtra University, Shree H.N. Shukla College of I.T. & Management, Rajkot (2023 – 2026)
 
 ---
 
-### 💊 RepeatSmart
-
-**Technologies:**  
-`React.js` `Material UI` `Redux Toolkit` `Axios`
-
-- Worked on a US-based **pharmacy and medicine management platform**
-- Developed reusable and responsive React components
-- Implemented state management using **Redux Toolkit**
-- Integrated frontend with backend APIs
-- Worked on features related to prescriptions, medicines and patient records
-- Fixed bugs and improved application performance
+## 🤖 AI-Assisted Development
+I use Claude, Codex IDE, and Antigravity IDE to speed up development.
 
 ---
 
-## 🎯 What I Work On
-
-| Area | Technologies |
-|------|-------------|
-| 🎨 Frontend | React.js, Next.js |
-| ⚙️ Backend | Node.js, Express.js |
-| 🗄️ Database | MongoDB, MySQL |
-| 🔗 APIs | REST APIs, Axios |
-| 📦 State Management | Redux Toolkit |
-| 🎨 UI | MUI, Tailwind CSS, Bootstrap |
-| 🤖 AI | ChatGPT, Google Gemini |
-| ☁️ Cloud | AWS, EC2 |
-| 🐧 Server | Linux |
-| 🛠️ Tools | Git, GitHub, Postman |
-
----
-
-## 🌱 Currently Learning
-
-- Advanced Backend Development
-- System Design
-- Scalable Architecture
-- Advanced Next.js
-- Cloud & Deployment
-- AI-assisted Software Development
-
----
-
-## 🔥 Top Skills
-
-- MERN Stack Development
-- Full-Stack Web Development
-- React.js & Next.js
-- Node.js & Express.js
-- REST API Development
-- MongoDB
-- Redux Toolkit
-- Responsive UI Development
-- AI-Assisted Development
-- AWS & Application Deployment
-- Problem Solving
-
----
-
-## 🌐 Connect With Me
-
-<p align="left">
-
-<a href="https://www.linkedin.com/in/mohit-kushawah">
-<img src="https://img.shields.io/badge/LinkedIn-Mohit%20Kushawah-blue?style=for-the-badge&logo=linkedin" />
-</a>
-
-<a href="mailto:kushwahmohit757@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail" />
-</a>
-
-<a href="https://github.com/MOHITKUSHWA">
-<img src="https://img.shields.io/badge/GitHub-MOHITKUSHWA-black?style=for-the-badge&logo=github" />
-</a>
-
-</p>
-
----
-
-## ⚡ Fun Fact
-
-> I turn ☕ into clean code and bugs into learning opportunities.
-
----
-
-⭐️ **Thanks for visiting my profile!**
-```
+## 🔍 Currently
+Open to full-time Full Stack / MERN developer roles. Let's connect!
